@@ -10,15 +10,16 @@ updated: 2026-12-15
 
 # Energy Supply Chain Study Plan (8–10 Hours/Week)
 
-Related: [[roadmap-master]] | [[edu-7day-sprint]] | [[masters-and-visa]] | [[study-tracker.base]]
+Related: [[roadmap-master]] | [[edu-7day-sprint]] | [[masters-and-visa]] | [[masters-application-prep]] | [[study-tracker.base]]
 
 ## 1. Weekly Schedule (Alongside Full-Time Studio Cilaki 45)
-Designed for **8–10 hours/week** without burning out on GIS project deadlines:
+Designed for **~10.75 hours/week** (synced to Google Calendar `Asia/Jakarta` WIB) without burning out on GIS project deadlines:
 
 | Day | Time Block (WIB) | Hours | Focus |
 | :--- | :--- | :---: | :--- |
-| **Mon – Thu** | 20:30 – 21:30 | **4 hrs** | Video lectures (1.25–1.5× speed) + concise Obsidian notes + Spaced Repetition flashcards (15 min) |
-| **Friday** | *Buffer / Rest* | **0–1 hr** | Recovery night or catch-up if Studio Cilaki has deadline overtime |
+| **Mon – Fri (Lunch)** | 12:15 – 12:30 | **1.25 hrs** | Active recall in Obsidian Spaced Repetition (`#flashcards/energy-scm`, `#flashcards/ielts-gre`) or NotebookLM Audio |
+| **Mon – Thu (Night)** | 20:30 – 21:30 | **4 hrs** | Video lectures (1.25–1.5× speed) + concise Obsidian notes |
+| **Friday (Night)** | *Buffer / Rest* | **0–1 hr** | Recovery night or catch-up if Studio Cilaki has deadline overtime |
 | **Saturday** | 09:00 – 12:00 | **3 hrs** | Deep technical practice: Python, SQL, Excel modeling, ArcGIS Network Analyst, Tableau/Power BI |
 | **Sunday** | 09:30 – 12:00 | **2.5 hrs** | Portfolio build (GitHub/maps) + IELTS prep (1.5 hr) + 15-min review in [[study-tracker.base]] |
 
@@ -78,7 +79,19 @@ Designed for **8–10 hours/week** without burning out on GIS project deadlines:
 - Install community plugin **Spaced Repetition** (`st3v3nmw/obsidian-spaced-repetition`) in Obsidian — uses FSRS/SM-2 scheduling directly on `Question :: Answer` flashcards inside your Markdown notes.
 - Invoke the cross-harness **`study-coach`** skill (`04-skills/study-coach/SKILL.md`) whenever finishing a module to generate Feynman explanations and spaced-repetition flashcards automatically.
 
-## 4. Open Study Tasks (Dataview)
+## 4. Quick Study Resource Links (Synced to Google Calendar)
+- **Coursera NTU — Rutgers Supply Chain Management:** https://www.coursera.org/specializations/supply-chain-management
+- **Coursera NTU — Math/Stats Refresher:** https://www.coursera.org/specializations/mathematics-machine-learning
+- **Coursera NTU — Rutgers Supply Chain Analytics:** https://www.coursera.org/specializations/supply-chain-analytics
+- **FutureLearn Campus — Energy & Environment:** https://www.futurelearn.com/subjects/nature-and-environment-courses
+- **MITx MicroMasters in SCM (`SC0x` Free Audit):** https://micromasters.mit.edu/scm/
+- **Univ. of Helsinki AutoGIS (Python GeoPandas/NetworkX):** https://autogis-site.readthedocs.io/
+- **SAP Learning (Free Supply Chain Overview):** https://learning.sap.com/
+- **Google NotebookLM (Mind Maps & Audio):** https://notebooklm.google.com/
+- **IELTS Prep:** [IELTS Liz](https://ieltsliz.com/) | [IELTS Advantage](https://www.ieltsadvantage.com/)
+- **GRE Prep (Optional):** [GregMat+](https://www.gregmat.com/) | [ETS GRE PowerPrep](https://www.ets.org/gre)
+
+## 5. Open Study Tasks (Dataview)
 ```dataview
 TASK
 FROM "06-areas/career/energy-supply-chain"
