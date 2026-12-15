@@ -10,7 +10,7 @@ updated: 2026-12-15
 
 # Energy Supply Chain Career Roadmap (2026–2035+)
 
-Related: [[edu-7day-sprint]] | [[study-plan]] | [[masters-and-visa]] | [[master-cv]]
+Related: [[edu-7day-sprint]] | [[study-plan]] | [[masters-and-visa]] | [[masters-application-prep]] | [[master-cv]]
 
 ## 1. Strategic Positioning
 - **Current Baseline:** S.T. Urban and Regional Planning (PWK), Institut Teknologi Bandung (GPA `3.58/4.00`, Cum Laude, 152 SKS), ~1 YoE, currently GIS Analyst at **Studio Cilaki 45**.

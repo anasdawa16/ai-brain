@@ -11,7 +11,7 @@ updated: 2026-12-15
 
 # Master's Abroad, Non-Bond Scholarships & Visa Data (2026 Baseline)
 
-Related: [[roadmap-master]] | [[study-plan]]
+Related: [[roadmap-master]] | [[study-plan]] | [[masters-application-prep]]
 
 > [!IMPORTANT]
 > **Non-Bond Rule:** Because your goal is staying abroad after graduation (without a mandatory return-to-Indonesia bond), **exclude** LPDP, Australia Awards (AAS), and Chevening. Target **merit-based university waivers**, **Erasmus Mundus**, **Danish Government Scholarships**, or **low/zero-tuition public universities** in Europe.
