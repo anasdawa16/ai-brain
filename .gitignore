@@ -1,0 +1,16 @@
+# Obsidian workspace state & caches (avoid merge conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/obsidian-git/data.json
+.trash/
+
+# OS & temporary files
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+
+# Never commit secrets
+.env
+.env.*
