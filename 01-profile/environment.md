@@ -38,3 +38,4 @@ Managed via [setup-links.ps1](../scripts/setup-links.ps1):
   - **Obsidian AI Brain** (`C:\Users\nassb\Documents\ai-brain`) holds Markdown context, decisions, and pointers.
   - **`G:\My Drive`** holds heavy assets and archives (PDFs, maps, slides, photos).
   - Active ArcGIS `.gdb` databases and Git code repositories stay on local `C:\` disk to avoid sync locks.
+- **Career & Tailored CV Output:** `C:\Users\nassb\Downloads\Lamaran Kerja` (local only; never commit to Git due to identity/PII documents in `1. UMUM\`).

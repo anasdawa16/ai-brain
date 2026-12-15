@@ -17,6 +17,7 @@ Root path: `C:\Users\nassb\Documents\ai-brain`
 ## 01-profile (Identity & Setup)
 - [about-me.md](../01-profile/about-me.md) (`[[about-me]]`) — Muhammad Anas profile, academic/GIS background, preferences, and Claude Desktop `anas` notes.
 - [environment.md](../01-profile/environment.md) (`[[environment]]`) — Local machine setup, active harnesses (Antigravity, Claude Code, Codex), Google Drive (`carelombok2024@gmail.com`, `G:\My Drive`) routing, CLI & hosting accounts.
+- [master-cv.md](../01-profile/master-cv.md) (`[[master-cv]]`) — Privacy-safe Markdown Single Source of Truth for CV facts, experience, projects, education, and certifications.
 
 ## 02-projects (Active & Past Projects)
 - [portfolio-website/overview.md](../02-projects/portfolio-website/overview.md) (`[[overview]]`) — Muhammad Anas's English portfolio site (`anasdawaa.dev`), ArcGIS Pro-style rebuild, Drive inventory, Stage 0–6 facts, Supabase/Netlify/GitHub setup, curation rules.
@@ -32,6 +33,11 @@ Root path: `C:\Users\nassb\Documents\ai-brain`
 
 ## 04-skills (Cross-Harness Skills)
 - `04-skills/` — Shared custom skills linked into Antigravity, Claude Code, and Codex.
+- [job-application/SKILL.md](../04-skills/job-application/SKILL.md) — On-demand workflow for job matching, CV tailoring into `Downloads\Lamaran Kerja`, and tracker updates.
 
 ## 05-journal (Session Logs)
 - `05-journal/` — Daily/session logs (not auto-loaded).
+
+## 06-areas (Ongoing Areas)
+- [career/job-criteria.md](../06-areas/career/job-criteria.md) (`[[job-criteria]]`) — Target roles, domains, screening rules, and job-scraper automation prompt.
+- [career/applications-tracker.md](../06-areas/career/applications-tracker.md) (`[[applications-tracker]]`) — Log of tailored job applications pointing to `Downloads\Lamaran Kerja`.
