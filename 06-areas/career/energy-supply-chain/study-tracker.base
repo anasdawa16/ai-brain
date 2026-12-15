@@ -1,0 +1,53 @@
+filters:
+  and:
+    - 'file.inFolder("06-areas/career/energy-supply-chain/courses")'
+    - 'file.ext == "md"'
+
+properties:
+  note.platform:
+    displayName: "Platform"
+  note.phase:
+    displayName: "Phase"
+  note.status:
+    displayName: "Status"
+  note.est_hours:
+    displayName: "Est. Hours"
+  note.cost:
+    displayName: "Cost"
+  note.target_quarter:
+    displayName: "Target Quarter"
+
+views:
+  - type: table
+    name: "Curriculum Schedule"
+    groupBy:
+      property: note.target_quarter
+      direction: ASC
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - platform
+      - phase
+      - status
+      - est_hours
+      - cost
+      - target_quarter
+    summaries:
+      est_hours: Sum
+  - type: kanban
+    name: "Study Board"
+    groupBy:
+      property: note.status
+      direction: ASC
+    groupOrder:
+      - todo
+      - planned
+      - in_progress
+      - done
+    order:
+      - file.name
+      - platform
+      - target_quarter
+      - est_hours

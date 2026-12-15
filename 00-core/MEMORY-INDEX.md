@@ -35,6 +35,7 @@ Root path: `C:\Users\nassb\Documents\ai-brain`
 - `04-skills/` — Shared custom skills linked into Antigravity, Claude Code, and Codex.
 - [humanizer/SKILL.md](../04-skills/humanizer/SKILL.md) — `blader/humanizer` v5.0.0 skill for detecting and removing AI-writing tells while preserving the writer's voice.
 - [job-application/SKILL.md](../04-skills/job-application/SKILL.md) — On-demand workflow for job matching, CV tailoring into `Downloads\Lamaran Kerja`, and tracker updates.
+- [study-coach/SKILL.md](../04-skills/study-coach/SKILL.md) — Converts study PDFs via `markitdown`, builds Feynman notes, Obsidian Spaced Repetition flashcards, and NotebookLM briefs.
 
 ## 05-journal (Session Logs)
 - `05-journal/` — Daily/session logs (not auto-loaded).
@@ -42,3 +43,7 @@ Root path: `C:\Users\nassb\Documents\ai-brain`
 ## 06-areas (Ongoing Areas)
 - [career/job-criteria.md](../06-areas/career/job-criteria.md) (`[[job-criteria]]`) — Target roles, domains, screening rules, and job-scraper automation prompt.
 - [career/applications-tracker.md](../06-areas/career/applications-tracker.md) (`[[applications-tracker]]`) — Log of tailored job applications pointing to `Downloads\Lamaran Kerja`.
+- [career/energy-supply-chain/roadmap-master.md](../06-areas/career/energy-supply-chain/roadmap-master.md) (`[[roadmap-master]]`) — 10-year Energy Supply Chain career roadmap, positioning, transcript gap fixes, and paid certs reference.
+- [career/energy-supply-chain/edu-7day-sprint.md](../06-areas/career/energy-supply-chain/edu-7day-sprint.md) (`[[edu-7day-sprint]]`) — Urgent 7-day checklist to claim student packs and lock Coursera NTU / FutureLearn before `.edu` expiry.
+- [career/energy-supply-chain/study-plan.md](../06-areas/career/energy-supply-chain/study-plan.md) (`[[study-plan]]`) — 24-month, 8–10 hr/wk study plan alongside Studio Cilaki, integrated with NotebookLM, Spaced Repetition, and alerts.
+- [career/energy-supply-chain/masters-and-visa.md](../06-areas/career/energy-supply-chain/masters-and-visa.md) (`[[masters-and-visa]]`) — Data-driven 2026 comparison of 7 Master's destinations, visa thresholds, non-bond scholarships, and shortlisted programs.
