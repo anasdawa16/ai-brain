@@ -1,146 +1,22 @@
 {
-  "nodes": [
-    {
-      "id": "b9f8663a84156f16",
-      "type": "file",
-      "file": "06-areas/career/energy-supply-chain/edu-7day-sprint.md",
-      "x": 0,
-      "y": 0,
-      "width": 320,
-      "height": 220,
-      "color": "1"
-    },
-    {
-      "id": "6071f9afbea6a270",
-      "type": "text",
-      "x": 400,
-      "y": 0,
-      "width": 360,
-      "height": 240,
-      "color": "2",
-      "text": "## Phase 1: Foundation & Pivot\n**Dec 2026 - Dec 2027 (1-2 YoE)**\n\n- Full-time GIS @ Studio Cilaki 45\n- Study **8-10 hrs/wk** (Rp 0 stack)\n- Coursera NTU: Rutgers SCM + Analytics + Math/Stats\n- FutureLearn: Energy Transition & Scope 3\n- Publish **2 Spatial Energy SCM** GitHub projects"
-    },
-    {
-      "id": "86eec7d29bb0baaf",
-      "type": "text",
-      "x": 840,
-      "y": 0,
-      "width": 360,
-      "height": 240,
-      "color": "3",
-      "text": "## Phase 2: Master's Apps (Non-Bond)\n**Oct 2027 - Apr 2028 (Fall 2028 Intake)**\n\n- **IELTS 7.0+** (Q3/Q4 2027)\n- Optional GMAT/GRE (for RSM / KLU)\n- 3 LORs (Cilaki + Kementrans + ITB)\n- Apply 5-6 programs with **no return bond**\n- Exclude LPDP / AAS / Chevening"
-    },
-    {
-      "id": "e7d041f73ebb1522",
-      "type": "text",
-      "x": 1280,
-      "y": 0,
-      "width": 380,
-      "height": 240,
-      "color": "4",
-      "text": "## Phase 3: Master's Abroad (2028-2030)\n**Tier 1:** Netherlands (12m Zoekjaar, HSM EUR 3,122/mo)\nGermany (EUR 0 tuition, 18m visa, PR 21-27m)\n\n**Tier 2:** Denmark (3yr Est. Card), Sweden, Singapore\n\n- Summer internship + industry thesis\n- Reach A2-B1 German/Dutch for ops hiring"
-    },
-    {
-      "id": "12fb624f60af2141",
-      "type": "text",
-      "x": 1740,
-      "y": 0,
-      "width": 380,
-      "height": 240,
-      "color": "5",
-      "text": "## Phase 4: Expert & Paid Certs (2030+)\n**Post-Master -> Senior -> Principal**\n\n- Employers: Orsted, Vestas, Siemens Energy,\n  Shell, Vattenfall, TenneT, Maersk, RHDHV\n- **Yr 2-4 Certs:** ASCM CSCP, CIPS L4, GARP SCR\n- **Yr 4-7 Certs:** SAP S/4HANA SCM, PMP, MCIPS"
-    },
-    {
-      "id": "edd4dfd8db229bc6",
-      "type": "file",
-      "file": "06-areas/career/energy-supply-chain/study-plan.md",
-      "x": 400,
-      "y": 320,
-      "width": 360,
-      "height": 200,
-      "color": "6"
-    },
-    {
-      "id": "624e543ca91a64b1",
-      "type": "file",
-      "file": "06-areas/career/energy-supply-chain/masters-and-visa.md",
-      "x": 1060,
-      "y": 320,
-      "width": 380,
-      "height": 200,
-      "color": "6"
-    },
-    {
-      "id": "19adf37e83c901b3",
-      "type": "file",
-      "file": "06-areas/career/energy-supply-chain/roadmap-master.md",
-      "x": 1520,
-      "y": 320,
-      "width": 360,
-      "height": 200,
-      "color": "6"
-    }
-  ],
-  "edges": [
-    {
-      "id": "84896d3e06788462",
-      "fromNode": "b9f8663a84156f16",
-      "fromSide": "right",
-      "toNode": "6071f9afbea6a270",
-      "toSide": "left",
-      "label": "Week 1"
-    },
-    {
-      "id": "dc1885915a8902bc",
-      "fromNode": "6071f9afbea6a270",
-      "fromSide": "right",
-      "toNode": "86eec7d29bb0baaf",
-      "toSide": "left",
-      "label": "2 YoE + Portfolio"
-    },
-    {
-      "id": "0e647f28da2af6b6",
-      "fromNode": "86eec7d29bb0baaf",
-      "fromSide": "right",
-      "toNode": "e7d041f73ebb1522",
-      "toSide": "left",
-      "label": "Fall 2028"
-    },
-    {
-      "id": "2092de654fa53d1e",
-      "fromNode": "e7d041f73ebb1522",
-      "fromSide": "right",
-      "toNode": "12fb624f60af2141",
-      "toSide": "left",
-      "label": "Post-Study Visa"
-    },
-    {
-      "id": "9a636f756ac7defe",
-      "fromNode": "6071f9afbea6a270",
-      "fromSide": "bottom",
-      "toNode": "edd4dfd8db229bc6",
-      "toSide": "top"
-    },
-    {
-      "id": "78afa19946e98549",
-      "fromNode": "86eec7d29bb0baaf",
-      "fromSide": "bottom",
-      "toNode": "624e543ca91a64b1",
-      "toSide": "top"
-    },
-    {
-      "id": "4af33a2ea10bad18",
-      "fromNode": "e7d041f73ebb1522",
-      "fromSide": "bottom",
-      "toNode": "624e543ca91a64b1",
-      "toSide": "top"
-    },
-    {
-      "id": "aebf2f7f04e6a9c0",
-      "fromNode": "12fb624f60af2141",
-      "fromSide": "bottom",
-      "toNode": "19adf37e83c901b3",
-      "toSide": "top"
-    }
-  ]
+	"nodes":[
+		{"id":"b9f8663a84156f16","type":"file","file":"06-areas/career/energy-supply-chain/edu-7day-sprint.md","x":0,"y":0,"width":320,"height":220,"color":"1"},
+		{"id":"6071f9afbea6a270","type":"text","x":400,"y":0,"width":360,"height":240,"color":"2","text":"## Phase 1: Foundation & Pivot\n**Dec 2026 - Dec 2027 (1-2 YoE)**\n\n- Full-time GIS @ Studio Cilaki 45\n- Study **8-10 hrs/wk** (Rp 0 stack)\n- Coursera NTU: Rutgers SCM + Analytics + Math/Stats\n- FutureLearn: Energy Transition & Scope 3\n- Publish **2 Spatial Energy SCM** GitHub projects"},
+		{"id":"86eec7d29bb0baaf","type":"text","x":840,"y":0,"width":360,"height":240,"color":"3","text":"## Phase 2: Master's Apps (Non-Bond)\n**Oct 2027 - Apr 2028 (Fall 2028 Intake)**\n\n- **IELTS 7.0+** (Q3/Q4 2027)\n- Optional GMAT/GRE (for RSM / KLU)\n- 3 LORs (Cilaki + Kementrans + ITB)\n- Apply 5-6 programs with **no return bond**\n- Exclude LPDP / AAS / Chevening"},
+		{"id":"e7d041f73ebb1522","type":"text","x":1280,"y":0,"width":380,"height":240,"color":"4","text":"## Phase 3: Master's Abroad (2028-2030)\n**Tier 1:** Netherlands (12m Zoekjaar, HSM EUR 3,122/mo)\nGermany (EUR 0 tuition, 18m visa, PR 21-27m)\n\n**Tier 2:** Denmark (3yr Est. Card), Sweden, Singapore\n\n- Summer internship + industry thesis\n- Reach A2-B1 German/Dutch for ops hiring"},
+		{"id":"12fb624f60af2141","type":"text","x":1740,"y":0,"width":380,"height":240,"color":"5","text":"## Phase 4: Expert & Paid Certs (2030+)\n**Post-Master -> Senior -> Principal**\n\n- Employers: Orsted, Vestas, Siemens Energy,\n  Shell, Vattenfall, TenneT, Maersk, RHDHV\n- **Yr 2-4 Certs:** ASCM CSCP, CIPS L4, GARP SCR\n- **Yr 4-7 Certs:** SAP S/4HANA SCM, PMP, MCIPS"},
+		{"id":"edd4dfd8db229bc6","type":"file","file":"06-areas/career/energy-supply-chain/study-plan.md","x":400,"y":320,"width":360,"height":200,"color":"6"},
+		{"id":"624e543ca91a64b1","type":"file","file":"06-areas/career/energy-supply-chain/masters-and-visa.md","x":1060,"y":320,"width":380,"height":200,"color":"6"},
+		{"id":"19adf37e83c901b3","type":"file","file":"06-areas/career/energy-supply-chain/roadmap-master.md","x":1520,"y":320,"width":360,"height":200,"color":"6"}
+	],
+	"edges":[
+		{"id":"84896d3e06788462","fromNode":"b9f8663a84156f16","fromSide":"right","toNode":"6071f9afbea6a270","toSide":"left","label":"Week 1"},
+		{"id":"dc1885915a8902bc","fromNode":"6071f9afbea6a270","fromSide":"right","toNode":"86eec7d29bb0baaf","toSide":"left","label":"2 YoE + Portfolio"},
+		{"id":"0e647f28da2af6b6","fromNode":"86eec7d29bb0baaf","fromSide":"right","toNode":"e7d041f73ebb1522","toSide":"left","label":"Fall 2028"},
+		{"id":"2092de654fa53d1e","fromNode":"e7d041f73ebb1522","fromSide":"right","toNode":"12fb624f60af2141","toSide":"left","label":"Post-Study Visa"},
+		{"id":"9a636f756ac7defe","fromNode":"6071f9afbea6a270","fromSide":"bottom","toNode":"edd4dfd8db229bc6","toSide":"top"},
+		{"id":"78afa19946e98549","fromNode":"86eec7d29bb0baaf","fromSide":"bottom","toNode":"624e543ca91a64b1","toSide":"top"},
+		{"id":"4af33a2ea10bad18","fromNode":"e7d041f73ebb1522","fromSide":"bottom","toNode":"624e543ca91a64b1","toSide":"top"},
+		{"id":"aebf2f7f04e6a9c0","fromNode":"12fb624f60af2141","fromSide":"bottom","toNode":"19adf37e83c901b3","toSide":"top"}
+	]
 }
