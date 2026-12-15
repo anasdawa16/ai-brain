@@ -19,6 +19,7 @@ Use this skill whenever the user asks to discover/scrape jobs, evaluate scraped 
 ### Stage 1 — Job Discovery (Wait for User Selection)
 1. Read and follow `alexandria.firecrawl.dev/go/jobtools` using Firecrawl MCP tools (`jobs_search`, `alexandria_library_search`, `alexandria_library_read`, `firecrawl_search`, `firecrawl_scrape`).
 2. Search across LinkedIn, Indeed, Glints, company websites, Workday, campus job portals, and campus career centers.
+   - **Query Optimization Tip (`jobs_search`):** `jobs_search` matches job titles strictly word-for-word. Always split searches into short 2–3 word role-title queries separated by uppercase `OR` (e.g., `"GIS Analyst OR Urban Planner"`, `"Research Associate OR Data Analyst"`) without skills, tools, or industry keywords inside the title query.
 3. Filter against `master-cv.md` and `job-criteria.md`: ~2 YoE (intern, entry-level, graduate programs, research opportunities) in Indonesia, Remote, or International with visa/work sponsorship.
 4. Present the **5 newest** matching jobs (with posting date, source, location/sponsorship note, and why it fits) and **wait** for the user to decide which role(s) to apply for before tailoring any CV.
 
