@@ -33,6 +33,7 @@ Root path: `C:\Users\nassb\Documents\ai-brain`
 
 ## 04-skills (Cross-Harness Skills)
 - `04-skills/` — Shared custom skills linked into Antigravity, Claude Code, and Codex.
+- [humanizer/SKILL.md](../04-skills/humanizer/SKILL.md) — `blader/humanizer` v5.0.0 skill for detecting and removing AI-writing tells while preserving the writer's voice.
 - [job-application/SKILL.md](../04-skills/job-application/SKILL.md) — On-demand workflow for job matching, CV tailoring into `Downloads\Lamaran Kerja`, and tracker updates.
 
 ## 05-journal (Session Logs)

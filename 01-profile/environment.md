@@ -12,6 +12,7 @@ updated: 2026-12-15
 - **AI Brain Vault:** `C:\Users\nassb\Documents\ai-brain`
 - **GitHub Account:** `anasdawa16` (`https://github.com/anasdawa16/ai-brain.git`)
 - **Netlify CLI:** Logged in (`anasdawaa` site)
+- **Document-to-Markdown CLI (`uv` + `markitdown`):** Installed globally via `uv tool install --python 3.12 "markitdown[all]"`; use `markitdown <file.pdf|docx|pptx|xlsx> -o <out.md>` to convert local documents once into Markdown instead of re-reading binaries.
 
 ## Linked Agent Harnesses
 Managed via [setup-links.ps1](../scripts/setup-links.ps1):
