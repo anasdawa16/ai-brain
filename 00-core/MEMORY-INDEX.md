@@ -21,6 +21,9 @@ Root path: `C:\Users\nassb\Documents\ai-brain`
 ## 02-projects (Active & Past Projects)
 - [portfolio-website/overview.md](../02-projects/portfolio-website/overview.md) (`[[overview]]`) — Muhammad Anas's English portfolio site (`anasdawaa.dev`), ArcGIS Pro-style rebuild, Drive inventory, Stage 0–6 facts, Supabase/Netlify/GitHub setup, curation rules.
 - [portfolio-website/motion-preferences.md](../02-projects/portfolio-website/motion-preferences.md) (`[[motion-preferences]]`) — Motion rules: no Replay buttons, replay on scroll via `replayOnView`, globe intro on every load, fixed header, no stacked-sheet transitions.
+- [studio-cilaki-45/overview.md](../02-projects/studio-cilaki-45/overview.md) (`[[overview]]`) — Studio Cilaki 45 WP Jambu RDTR 1:5.000 base map project, GDB paths, Spektek V3 vs V4-1 schema gotcha, and QC status.
+- [studio-cilaki-45/acuan-kerja-peta-dasar-rdtr.md](../02-projects/studio-cilaki-45/acuan-kerja-peta-dasar-rdtr.md) (`[[acuan-kerja-peta-dasar-rdtr]]`) — Technical standards, 2D digitization rules, top-down perspective, and topology validation matrix.
+- [studio-cilaki-45/audit-bangunan-fasum-wp-jambu.md](../02-projects/studio-cilaki-45/audit-bangunan-fasum-wp-jambu.md) (`[[audit-bangunan-fasum-wp-jambu]]`) — Attribute audit findings for `BANGUNAN_FASUM_AR` (12,906 polygons) in WP Jambu.
 
 ## 03-knowledge (On-Demand Reference)
 - `03-knowledge/debugging/` — Solutions to recurring bugs and environment issues.
