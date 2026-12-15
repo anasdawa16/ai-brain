@@ -16,7 +16,7 @@ Root path: `C:\Users\nassb\Documents\ai-brain`
 
 ## 01-profile (Identity & Setup)
 - [about-me.md](../01-profile/about-me.md) (`[[about-me]]`) — Muhammad Anas profile, academic/GIS background, preferences, and Claude Desktop `anas` notes.
-- [environment.md](../01-profile/environment.md) (`[[environment]]`) — Local machine setup, active harnesses (Antigravity, Claude Code, Codex), CLI & hosting accounts.
+- [environment.md](../01-profile/environment.md) (`[[environment]]`) — Local machine setup, active harnesses (Antigravity, Claude Code, Codex), Google Drive (`carelombok2024@gmail.com`, `G:\My Drive`) routing, CLI & hosting accounts.
 
 ## 02-projects (Active & Past Projects)
 - [portfolio-website/overview.md](../02-projects/portfolio-website/overview.md) (`[[overview]]`) — Muhammad Anas's English portfolio site (`anasdawaa.dev`), ArcGIS Pro-style rebuild, Drive inventory, Stage 0–6 facts, Supabase/Netlify/GitHub setup, curation rules.
