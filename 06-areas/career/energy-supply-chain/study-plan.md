@@ -34,18 +34,23 @@ Designed for **~10.75 hours/week** (synced to Google Calendar `Asia/Jakarta` WIB
 - [ ] Complete Rutgers SCM Specialization (Coursera NTU) #study 📅 2027-03-15
 - [ ] Complete certified Math & Statistics refresher course #study 📅 2027-03-31
 
-### Q2 (Apr – Jun 2027) — Supply Chain Analytics & Energy Systems
+### Q2 (Apr – Jun 2027) — Supply Chain Analytics, DataCamp Sprint & SAP `C_TS452_2601`
+- **DataCamp 3-Month Sprint (GitHub Student Pack):** Activate on **April 1, 2027** (SQL for Data Analysis, Python Data Manipulation, Power BI).
+- **SAP S/4HANA (`C_TS452_2601`):** Complete *Implementing SAP S/4HANA Cloud Private Edition, Sourcing and Procurement* Learning Journey + live practice sandbox exercises (`#flashcards/sap-ts452`).
 - **Coursera (NTU):** *Supply Chain Analytics Specialization* (Rutgers — visual storytelling, demand/inventory analytics, Excel modeling).
-- **Python & Geo-Automation:** *Automating GIS Processes* (University of Helsinki open course) + SQL joins/window functions for logistics data.
+- **Python & Geo-Automation:** *Automating GIS Processes* (University of Helsinki open course) using GitHub Codespaces (180 core-hrs/mo) / JetBrains DataGrip.
 - **FutureLearn (Campus):** *Energy Transition / Power Systems / Renewable Energy* modules (TU Delft / Imperial College London).
+- [ ] Activate DataCamp 3-month perk (Apr 1, 2027) & finish SQL/Python/Power BI tracks #study 📅 2027-06-30
 - [ ] Complete Rutgers Supply Chain Analytics Specialization #study 📅 2027-06-15
 - [ ] Finish FutureLearn Energy Transition module & save certificate #study 📅 2027-06-30
 
-### Q3 (Jul – Sep 2027) — Sustainable SCM, Energy Finance & Portfolio #1
+### Q3 (Jul – Sep 2027) — SAP Exam, Sustainable SCM & Portfolio #1
+- **SAP Exam Attempt #1 (Target July 2027):** Sit `C_TS452_2601` 3-hour System-Based Assessment (Attempt #2 kept as backup before student subscription expires).
 - **FutureLearn (Campus):** *Sustainable Supply Chain / Circular Economy / Scope 3 Decarbonization*.
 - **Coursera (NTU):** *Renewable Energy & Green Finance / LCOE* (Duke / DTU).
 - **Optional Quantitative Audit (Free):** MITx `SC0x` (*Supply Chain Analytics*) on edX (audit free for graduate-level optimization rigor).
 - **Portfolio Project 1 (GitHub + `anasdawaa.dev`):** *Spatial Renewable Energy Supply Chain & Location-Allocation Model* (combining Papua/Eastern Indonesia or Sumatra spatial data + demand + LCOE + transport network cost in Python/ArcGIS + Tableau/Power BI dashboard).
+- [ ] Pass SAP S/4HANA `C_TS452_2601` Attempt #1 (3h System-Based Assessment) #study 📅 2027-07-15
 - [ ] Publish Portfolio Project 1 (GitHub repo + live summary on `anasdawaa.dev`) #study 📅 2027-09-20
 
 ### Q4 (Oct – Dec 2027) — Admissions Tests, Portfolio #2 & Master's Apps
@@ -86,7 +91,10 @@ Designed for **~10.75 hours/week** (synced to Google Calendar `Asia/Jakarta` WIB
 - **FutureLearn Campus — Energy & Environment:** https://www.futurelearn.com/subjects/nature-and-environment-courses
 - **MITx MicroMasters in SCM (`SC0x` Free Audit):** https://micromasters.mit.edu/scm/
 - **Univ. of Helsinki AutoGIS (Python GeoPandas/NetworkX):** https://autogis-site.readthedocs.io/
-- **SAP Learning (Free Supply Chain Overview):** https://learning.sap.com/
+- **SAP S/4HANA `C_TS452_2601` Exam Hub:** https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement
+- **SAP `C_TS452_2601` Slot Booking:** https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement/exam/schedule
+- **GitHub Student Pack (Copilot, Codespaces, DataCamp Apr 2027):** https://education.github.com/pack
+- **SAP Learning (Overview):** https://learning.sap.com/
 - **Google NotebookLM (Mind Maps & Audio):** https://notebooklm.google.com/
 - **IELTS Prep:** [IELTS Liz](https://ieltsliz.com/) | [IELTS Advantage](https://www.ieltsadvantage.com/)
 - **GRE Prep (Optional):** [GregMat+](https://www.gregmat.com/) | [ETS GRE PowerPrep](https://www.ets.org/gre)

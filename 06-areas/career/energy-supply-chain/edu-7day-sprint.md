@@ -19,11 +19,12 @@ Your `.edu` email expires in **7 days**. Claim these **verified student benefits
 - [ ] Save backup recovery email (`anasdawa16@gmail.com`) on Coursera and FutureLearn profiles so earned certificates never get locked behind the expiring `.edu` inbox #edu-sprint 📅 2026-12-17
 
 ## Day 3–4: Data, GIS & Coding Student Packs
-- [ ] Claim **GitHub Student Developer Pack** (`https://education.github.com/pack`) — unlocks Copilot Pro, cloud credits, domains, and dev tools #edu-sprint 📅 2026-12-18
+- [x] Claim **GitHub Student Developer Pack** (`https://education.github.com/pack`) — active for 1 year (Copilot Pro, Codespaces 180 core-hrs/mo, JetBrains, DataCamp 3-mo held for Apr 2027) #edu-sprint ✅ 2026-12-15
+- [x] Unlock **SAP S/4HANA `C_TS452_2601`** Student Certification (2 attempts, 3h System-Based Assessment) #edu-sprint ✅ 2026-12-15
 - [ ] Claim **Tableau for Students** 1-year free Desktop & Prep license (`https://www.tableau.com/academic/students`) for Supply Chain KPI dashboards #edu-sprint 📅 2026-12-18
 - [ ] Claim **JetBrains Student License** (PyCharm Professional & DataGrip for Python/SQL) (`https://www.jetbrains.com/community/education/#students`) #edu-sprint 📅 2026-12-19
 
 ## Day 5–7: Cloud, Design & Backup
-- [ ] Claim **Azure for Students** ($100 free cloud credit, no credit card required) (`https://azure.microsoft.com/en-us/free/students/`) #edu-sprint 📅 2026-12-20
+- **Azure for Students:** *Skipped (ineligible on this `.edu`)* — use **GitHub Codespaces (180 core-hrs/mo)** + **Supabase & Netlify free tiers** instead.
 - [ ] Claim **Figma Education** (`https://www.figma.com/education/`) for clean architecture & supply chain network diagrams #edu-sprint 📅 2026-12-20
 - [ ] Export/bookmark any important files from the `.edu` Google Drive or inbox to `G:\My Drive` before deactivation #edu-sprint 📅 2026-12-21

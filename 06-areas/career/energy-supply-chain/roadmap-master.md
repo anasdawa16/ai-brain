@@ -40,7 +40,8 @@ Related: [[edu-7day-sprint]] | [[study-plan]] | [[masters-and-visa]] | [[masters
 
 ### Phase 1 — Foundation & Domain Pivot (Dec 2026 – Dec 2027 | 1–2 YoE)
 - Keep full-time GIS Analyst role at **Studio Cilaki 45** while executing an **8–10 hr/week** study schedule (see [[study-plan]]).
-- Execute [[edu-7day-sprint]] this week before `.edu` access expires.
+- Execute [[edu-7day-sprint]] this week before `.edu` access expires; leverage your **1-year GitHub Student Pack** (Copilot, Codespaces 180 core-hrs/mo, JetBrains, plus **DataCamp 3-month sprint held for Apr–Jun 2027**).
+- Pass **SAP S/4HANA Sourcing & Procurement (`C_TS452_2601`)** using your free student subscription (**2 attempts**, target Attempt #1 in **July 2027**).
 - Build **2 portfolio projects** bridging GIS/operations to Energy Supply Chain.
 - Gradually pivot target roles toward Energy / Logistics / Infrastructure Supply Chain (think tanks, energy transition consultancies, utilities, downstream fuel/EV/battery logistics).
 
@@ -58,17 +59,17 @@ Related: [[edu-7day-sprint]] | [[study-plan]] | [[masters-and-visa]] | [[masters
 - **Target Global Employers:** Ørsted, Vestas, Siemens Energy, Shell, Vattenfall, TenneT, Maersk Energy Transition, ABB, Royal HaskoningDHV, Mott MacDonald, ERM, Ramboll, Schneider Electric.
 - **Years 3–5 Post-Master (Senior Specialist / Manager / Principal):** Lead regional energy supply chains, offshore wind/hydrogen logistics, supplier decarbonization, or capital project procurement.
 
-## 4. Paid Certifications Reference Roadmap (Post-Fresh-Grad / Employer-Funded)
-*Skip paid exams now; revisit once earning full salary or sponsored by an employer.*
+## 4. Paid & Enterprise Certifications Roadmap
+*Promoted SAP `C_TS452_2601` into Phase 1 because your student subscription unlocked 2 free attempts; save the rest below for post-grad / employer sponsorship.*
 
 | Career Stage | Certification | Why & ROI |
 | :--- | :--- | :--- |
+| **Phase 1 (Q2–Q3 2027 — UNLOCKED FREE)** | **SAP S/4HANA Sourcing & Procurement (`C_TS452_2601`)** | 3h System-Based Assessment (2 student attempts). Core enterprise ERP stack used by Ørsted, Vestas, Siemens Energy, Shell, Vattenfall, Maersk |
 | **Year 2–4 (Junior–Mid)** | **ASCM CSCP** *(or CPIM)* | Gold-standard global SCM credential recognized across Europe, Singapore, and multinationals |
 | **Year 2–4 (Procurement track)** | **CIPS Level 4 Diploma** | High value in UK, Europe, and energy/infrastructure capital procurement |
 | **Year 2–4 (Energy/ESG track)** | **GARP SCR** (Sustainability & Climate Risk) | Strong credibility for energy transition, Scope 3 supply chains, and green finance |
 | **Year 2–4 (GIS edge)** | **Esri ArcGIS Pro Associate** | Validates spatial network modeling edge alongside Studio Cilaki experience |
-| **Year 4–7 (Senior–Lead)** | **SAP S/4HANA Sourcing & Procurement / SCM** | Core enterprise ERP stack used by major European & global energy companies |
-| **Year 4–7 (Capital Projects)** | **PMI PMP** + **CIPS MCIPS** | Essential for leading multi-million-dollar energy infrastructure & supplier programs |
+| **Year 4–7 (Senior–Lead)** | **PMI PMP** + **CIPS MCIPS** | Essential for leading multi-million-dollar energy infrastructure & supplier programs |
 
 ## 5. Integrated AI Brain Tooling
 - **Daily/Weekly Execution:** Obsidian Tasks (`#study`, `#edu-sprint`) + [[study-tracker.base]].
