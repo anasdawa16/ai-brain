@@ -173,6 +173,6 @@ Otot kaki (**51%**) dan lengan (**38%**) sudah sangat matang. Area yang paling p
 
 ## 7. Log Cek Komposisi Tubuh
 
-| Tanggal | Berat Badan | Lemak Subkutan | Whole Body (Otot) | Trunk | Arm | Leg | Catatan |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| 2026-12-16 | 73,5 kg | 14,4% (~10,6 kg) | 34% (~25 kg) | 27,7% | 38% | 51% | Baseline awal lean bulk (170 cm, BMI 25,4 kg/m²) |
+| Tanggal    | Berat Badan |  Lemak Subkutan  | Whole Body (Otot) | Trunk | Arm | Leg | Catatan                                          |
+| :--------- | :---------: | :--------------: | :---------------: | :---: | :-: | :-: | :----------------------------------------------- |
+| 2026-12-16 |   73,5 kg   | 14,4% (~10,6 kg) |   34% (~25 kg)    | 27,7% | 38% | 51% | Baseline awal lean bulk (170 cm, BMI 25,4 kg/m²) |
