@@ -24,6 +24,12 @@ Urban and Regional Planning graduate from Institut Teknologi Bandung (GPA 3.58/4
 - **Languages:** Indonesian (Native), English (Professional Working Proficiency).
 
 ## Work Experience
+### GIS Analyst — Studio Cilaki 45
+*Bandung, Jawa Barat | Dec 2026 – Present*
+- Produce and validate 1:5,000 Detailed Spatial Plan (RDTR) base maps in ArcGIS Pro under SRGI 2013 (WGS 1984 UTM) and Spektek V4 technical standards.
+- Audited 12,900+ building and public-facility polygons against official BIG RBI 1:25,000, toponym, and POI reference datasets to resolve attribute mismatches and missing classifications.
+- Structured automated quality-control screening layers to flag non-residential assets and large-footprint structures (>= 500 m²) for verification.
+
 ### Research Associate — Ministry of Transmigration of the Republic of Indonesia
 *Jayapura, Papua | Jul 2026 – Nov 2026*
 - Developed an area-level Clean Water Supply Master Plan for Transmigration Area covering 9 villages (8,025 people), including land cover/land-use analysis, population and demand projections, and GIS-based disaster risk assessment.
